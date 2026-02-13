@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/library-management-ui/static/css/main.b9a15a65.css",
+    "main.js": "/library-management-ui/static/js/main.131aa430.js",
+    "index.html": "/library-management-ui/index.html",
+    "main.b9a15a65.css.map": "/library-management-ui/static/css/main.b9a15a65.css.map",
+    "main.131aa430.js.map": "/library-management-ui/static/js/main.131aa430.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b9a15a65.css",
+    "static/js/main.131aa430.js"
+  ]
+}
