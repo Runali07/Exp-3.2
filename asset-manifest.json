@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/library-management-ui/static/css/main.b9a15a65.css",
-    "main.js": "/library-management-ui/static/js/main.131aa430.js",
+    "main.css": "/library-management-ui/static/css/main.3a9ec735.css",
+    "main.js": "/library-management-ui/static/js/main.e7c414ce.js",
     "index.html": "/library-management-ui/index.html",
-    "main.b9a15a65.css.map": "/library-management-ui/static/css/main.b9a15a65.css.map",
-    "main.131aa430.js.map": "/library-management-ui/static/js/main.131aa430.js.map"
+    "main.3a9ec735.css.map": "/library-management-ui/static/css/main.3a9ec735.css.map",
+    "main.e7c414ce.js.map": "/library-management-ui/static/js/main.e7c414ce.js.map"
   },
   "entrypoints": [
-    "static/css/main.b9a15a65.css",
-    "static/js/main.131aa430.js"
+    "static/css/main.3a9ec735.css",
+    "static/js/main.e7c414ce.js"
   ]
 }
